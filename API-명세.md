@@ -70,7 +70,7 @@
 
 <br/>
 
-## 1-2) 엔드포인트
+## 1-2) 주요 엔드포인트
  ```
  POST   /recipients/
  GET    /recipients/
@@ -231,7 +231,7 @@
 
 <br/>
 
- ## 2-2) 엔드포인트
+ ## 2-2) 주요 엔드포인트
  ```
  POST   /recipients/{recipientId}/messages/
  GET    /recipients/{recipientId}/messages/
@@ -357,7 +357,7 @@
 
 <br/>
 
- ## 3-2) 엔드포인트
+ ## 3-2) 주요 엔드포인트
  ```
  POST   /recipients/{recipient_id}/reactions/
  GET    /recipients/{recipient_id}/reactions/
