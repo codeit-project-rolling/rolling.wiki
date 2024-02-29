@@ -42,7 +42,7 @@
 
  ### 예시
  ```json
-  {
+ {
     "id": 2,
     "name": "강영훈",
     "backgroundColor": "green",
@@ -61,12 +61,12 @@
         "createdAt": "2023-11-01T08:05:25.399056Z"
       },
       ...
-   ],
+    ],
     "reactionCount": 48,
     "topReactions": [
-      ...
+     ...
     ]
-  }
+ }
   ```
 
 <br/>
@@ -97,8 +97,8 @@
  Content-Type: application/json
 
  {
-   "name": "강영훈",
-   "backgroundColor": "purple"
+    "name": "강영훈",
+    "backgroundColor": "purple"
  }
  ```
 
@@ -108,15 +108,15 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "id": 13,
-   "name": "강영훈",
-   "backgroundColor": "purple",
-   "backgroundImageURL": null,
-   "createdAt": "2023-11-01T08:00:09.135025Z",
-   "messageCount": 0,
-   "recentMessages": [],
-   "reactionCount": 0,
-   "topReactions": []
+    "id": 13,
+    "name": "강영훈",
+    "backgroundColor": "purple",
+    "backgroundImageURL": null,
+    "createdAt": "2023-11-01T08:00:09.135025Z",
+    "messageCount": 0,
+    "recentMessages": [],
+    "reactionCount": 0,
+    "topReactions": []
  }
  ```
 
@@ -145,12 +145,12 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "count": 5,
-   "next": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&offset=4&sort=like",
-   "previous": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&sort=like",
-   "results": [
+    "count": 5,
+    "next": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&offset=4&sort=like",
+    "previous": "https://rolling-api.vercel.app/0-3/recipients/?limit=3&sort=like",
+    "results": [
      ...
-   ]
+    ]
  }
  ```
 
@@ -166,19 +166,19 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "id": 2,
-   "name": "강영훈",
-   "backgroundColor": "green",
-   "backgroundImageURL": null,
-   "createdAt": "2023-10-26T13:19:31.401765Z",
-   "messageCount": 3,
-   "recentMessages": [
+    "id": 2,
+    "name": "강영훈",
+    "backgroundColor": "green",
+    "backgroundImageURL": null,
+    "createdAt": "2023-10-26T13:19:31.401765Z",
+    "messageCount": 3,
+    "recentMessages": [
      ...
-   ],
-   "reactionCount": 48,
-   "topReactions": [
+    ],
+    "reactionCount": 48,
+    "topReactions": [
      ...
-   ]
+    ]
  }
  ```
 
@@ -219,14 +219,14 @@
  ### 예시
  ```json
  {
- 	"id": 32,
- 	"recipientId": 2,
- 	"sender": "김하은",
- 	"profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
- 	"relationship": "가족",
- 	"content": "열심히 일하는 모습 멋있습니다.",
- 	"font": "Pretendard",
-   "createdAt": "2023-11-01T08:05:25.399056Z"
+    "id": 32,
+    "recipientId": 2,
+    "sender": "김하은",
+    "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
+    "relationship": "가족",
+    "content": "열심히 일하는 모습 멋있습니다.",
+    "font": "Pretendard",
+    "createdAt": "2023-11-01T08:05:25.399056Z"
  }
  ```
 
@@ -263,13 +263,11 @@
  Content-Type: application/json
 
  {
-     "sender": "김하은",
-     "relationship": "가족",
-     "content": "열심히 일하는 모습 멋있습니다.",
-     "font": "Pretendard",
-     "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8"
-
-
+    "sender": "김하은",
+    "relationship": "가족",
+    "content": "열심히 일하는 모습 멋있습니다.",
+    "font": "Pretendard",
+    "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8"
  }
  ```
 
@@ -279,14 +277,14 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "id": 32,
-   "recipientId": 2,
-   "sender": "김하은",
-   "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
-   "relationship": "가족",
-   "content": "열심히 일하는 모습 멋있습니다.",
-   "font": "Pretendard",
-   "createdAt": "2023-11-01T08:33:02.124377Z"
+    "id": 32,
+    "recipientId": 2,
+    "sender": "김하은",
+    "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
+    "relationship": "가족",
+    "content": "열심히 일하는 모습 멋있습니다.",
+    "font": "Pretendard",
+    "createdAt": "2023-11-01T08:33:02.124377Z"
  }
  ```
 
@@ -313,12 +311,12 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "count": 4,
-   "next": null,
-   "previous": "https://rolling-api.vercel.app/0-3/recipients/2/messages/?limit=3",
-   "results": [
+    "count": 4,
+    "next": null,
+    "previous": "https://rolling-api.vercel.app/0-3/recipients/2/messages/?limit=3",
+    "results": [
      ...
-   ]
+    ]
  }
  ```
 
@@ -351,10 +349,10 @@
  ### 예시
  ```json
  {
- 	"id": 24,
- 	"recipient_id": 2,
- 	"emoji": "😍",
- 	"count": 15
+    "id": 24,
+    "recipient_id": 2,
+    "emoji": "😍",
+    "count": 15
  }
  ```
 
@@ -387,8 +385,8 @@
 
 
  {
-     "emoji": "🥰",
-     "type": "increase"
+    "emoji": "🥰",
+    "type": "increase"
  }
  ```
 
@@ -398,10 +396,10 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
- 	"id": 24,
- 	"recipient_id": 2,
-   "emoji": "🥰",
-   "count": 8
+    "id": 24,
+    "recipient_id": 2,
+    "emoji": "🥰",
+    "count": 8
  }
  ```
 
@@ -428,11 +426,11 @@
  ### 성공 리스폰스 바디 예시
  ```json
  {
-   "count": 5,
-   "next": null,
-   "previous": "https://rolling-api.vercel.app/0-3/recipients/2/reactions/?limit=2&offset=1",
-   "results": [
+    "count": 5,
+    "next": null,
+    "previous": "https://rolling-api.vercel.app/0-3/recipients/2/reactions/?limit=2&offset=1",
+    "results": [
      ...
-   ]
+    ]
  }
  ```
