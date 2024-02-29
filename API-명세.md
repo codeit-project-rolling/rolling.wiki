@@ -306,7 +306,7 @@
 # 3. 리액션 (Reaction)
 롤링 페이퍼 객체에 대한 리액션 데이터를 저장합니다.
 
- ## 객체
+ ## 3-1) 객체
  - `id`: integer  
  답변 객체에 대한 고유 식별자.
  - `recipientId`: integer  
@@ -326,23 +326,23 @@
  }
  ```
 
- ## 엔드포인트
+ ## 3-2) 엔드포인트
  ```
  POST   /recipients/{recipient_id}/reactions/
  GET    /recipients/{recipient_id}/reactions/
  ```
 
- ### 대상에게 리액션 달기
- #### 엔드포인트
+ ## 3-3) 대상에게 리액션 달기
+ ### 엔드포인트
  - `POST /recipients/{recipient_id}/reactions/`
 
- #### 바디 파라미터
+ ### 바디 파라미터
  - `emoji`: string required  
  이모지 이름.
  - `type`:  string (”increase” | “decrease”) required  
  이모지 개수를 늘릴 건지 줄일 건지. ”increase” | “decrease” 중 하나의 값이어야 합니다.
 
- #### 리퀘스트 예시
+ ### 리퀘스트 예시
  ```
  POST
 
@@ -356,10 +356,10 @@
  }
  ```
 
- #### 리턴 내용
+ ### 리턴 내용
  유효한 URL 파라미터를 제공했을 시, 201 상태 코드와 함께 바디에는 새롭게 생성된 답변 객체가 리턴됩니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
- ### 성공 리스폰스 바디 예시
+ #### 성공 리스폰스 바디 예시
  ```json
  {
  	"id": 24,
@@ -369,25 +369,25 @@
  }
  ```
 
- ### 대상에게 단 리액션 조회
- #### 엔드포인트
+ ## 3-4) 대상에게 단 리액션 조회
+ ### 엔드포인트
  - `GET /recipients/{recipient_id}/reactions/`
 
- #### 쿼리(Query) 파라미터
+ ### 쿼리(Query) 파라미터
  - `limit`: integer  
  리턴받기 원하는 질문 대상 객체 수. 값을 전달하지 않으면 8개의 객체가 리턴됩니다.
  - `offset`: integer  
  가장 앞 객체부터 건너뛰고 싶은 객체 수. 값을 전달하지 않으면 건너뛰지 않습니다.
 
- #### 리퀘스트 예시
+ ### 리퀘스트 예시
  ```
  GET https://rolling-api.vercel.app/0-3/recipients/2/reactions/?limit=2&offset=3
  ```
 
- #### 리턴 내용
+ ### 리턴 내용
  유효한 파라미터를 보냈을 시, 200 상태 코드와 함께 메세지 객체 목록과 메타 데이터가 바디로 리턴됩니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
- ### 성공 리스폰스 바디 예시
+ #### 성공 리스폰스 바디 예시
  ```json
  {
    "count": 5,
