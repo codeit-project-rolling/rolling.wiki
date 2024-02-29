@@ -71,17 +71,17 @@ GET    /recipients/{recipientId}/
 DELETE /recipients/{recipientId}/
 ```
 
-### 롤링 페이퍼 대상 생성
-#### 엔드포인트
+## 롤링 페이퍼 대상 생성
+### 엔드포인트
 - `POST /recipients/`
 
-#### 바디 파라미터
+### 바디 파라미터
 - `name`: string required  
 롤링 페이퍼 대상의 이름.
 - `backgroundColor`: string required  
 롤링 페이퍼 대상 게시글이 사용할 배경색. “beige” | “purple” | “blue” | “green” 중 하나의 값을 사용해야 합니다.
 
-#### 리퀘스트 예시
+### 리퀘스트 예시
 ```
 POST https://rolling-api.vercel.app/0-3/recipients/
 Content-Type: application/json
@@ -92,10 +92,10 @@ Content-Type: application/json
 }
 ```
 
-#### 리스폰스
+### 리스폰스
 객체 생성 성공할 시, 201 상태 코드와 함께 롤링 페이퍼 대상 객체가 리스폰스 바디로 리턴됩니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
-### 성공 리스폰스 바디 예시
+#### 성공 리스폰스 바디 예시
 ```json
 {
   "id": 13,
