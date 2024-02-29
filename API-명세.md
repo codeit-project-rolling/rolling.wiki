@@ -3,6 +3,8 @@
  https://rolling-api.vercel.app/
  ```
 
+<br/>
+
 # 기수/팀 별 루트 URL
 ```
 `https://rolling-api.vercel.app/{기수}-{팀}/`
@@ -10,9 +12,13 @@
 
 롤링 API는 URL에 포함되는 기수와 팀 번호를 통해 구분합니다. 기수와 팀 번호는 도메인 바로 뒤 경로에 `/{기수}-{팀}/` 형태로 추가됩니다. 예를 들어 0기 3팀이면 `https://rolling-api.vercel.app/0-3/` 이렇게 시작하는 URL을 사용해야 다른 팀들과 구분됩니다. 팀/기수별 기본 URL 뒤에 아래 엔드포인트들을 추가해서 리퀘스트를 보내주세요.
 
+<br/>
+
 # 1. 대상 (Recipient)
 
 게시판에 등록하는 롤링 페이퍼 대상 데이터를 저장합니다.
+
+<br/>
 
 ## 1-1) 객체
  - `id`: integer  
@@ -63,6 +69,8 @@
   }
   ```
 
+<br/>
+
 ## 1-2) 엔드포인트
  ```
  POST   /recipients/
@@ -70,6 +78,8 @@
  GET    /recipients/{recipientId}/
  DELETE /recipients/{recipientId}/
  ```
+
+<br/>
 
  ## 1-3) 롤링 페이퍼 대상 생성
  ### 엔드포인트
@@ -110,6 +120,8 @@
  }
  ```
 
+<br/>
+
  ## 1-4) 롤링 페이퍼 대상 목록 조회
  ### 엔드포인트
  - `GET  /recipients/`
@@ -142,6 +154,8 @@
  }
  ```
 
+<br/>
+
  ## 1-5) 롤링 페이퍼 대상 조회
  ### 엔드포인트
  - `GET /recipients/{recipientId}/`
@@ -168,6 +182,8 @@
  }
  ```
 
+<br/>
+
  ## 1-6) 롤링 페이퍼 대상 삭제
  ### 엔드포인트
  - `DELETE /recipientId/{recipientId}/`
@@ -175,8 +191,12 @@
  ### 리턴 내용
  유효한 URL 파라미터를 제공했을 시, 204 상태 코드가 리턴됩니다. 바디에는 아무 데이터가 리턴되지 않습니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
+<br/>
+
 # 2. 메세지 (Message)
 롤링 페이퍼 대상에게 남기는 메세지 데이터를 저장합니다.
+
+<br/>
 
  ## 2-1) 객체
  - `id`: integer  
@@ -210,12 +230,16 @@
  }
  ```
 
+<br/>
+
  ## 2-2) 엔드포인트
  ```
  POST   /recipients/{recipientId}/messages/
  GET    /recipients/{recipientId}/messages/
  DELETE /messages/{messageId}/
  ```
+
+<br/>
 
  ## 2-3) 대상에게 보내는 메세지 생성
  ### 엔드포인트
@@ -266,6 +290,8 @@
  }
  ```
 
+<br/>
+
 ## 2-4) 대상에게 보낸 메세지 목록 조회
  ### 엔드포인트
  - `GET /recipients/{recipientId}/messages/`
@@ -296,6 +322,8 @@
  }
  ```
 
+<br/>
+
  ## 2-5) 메세지 삭제
  ### 엔드포인트
  - `DELETE /messages/{messageId}/`
@@ -303,8 +331,12 @@
  ### 리턴 내용
  유효한 URL 파라미터를 제공했을 시, 204 상태 코드가 리턴됩니다. 바디에는 아무 데이터가 리턴되지 않습니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
+<br/>
+
 # 3. 리액션 (Reaction)
 롤링 페이퍼 객체에 대한 리액션 데이터를 저장합니다.
+
+<br/>
 
  ## 3-1) 객체
  - `id`: integer  
@@ -326,11 +358,15 @@
  }
  ```
 
+<br/>
+
  ## 3-2) 엔드포인트
  ```
  POST   /recipients/{recipient_id}/reactions/
  GET    /recipients/{recipient_id}/reactions/
  ```
+
+<br/>
 
  ## 3-3) 대상에게 리액션 달기
  ### 엔드포인트
@@ -368,6 +404,8 @@
    "count": 8
  }
  ```
+
+<br/>
 
  ## 3-4) 대상에게 단 리액션 조회
  ### 엔드포인트
