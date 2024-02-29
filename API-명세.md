@@ -1,4 +1,4 @@
-# API 호스트
+# 0. API 호스트
 ## 실습용
  ```
  https://rolling-api.vercel.app/
