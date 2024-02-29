@@ -48,7 +48,7 @@
     "backgroundColor": "green",
     "backgroundImageURL": null,
     "createdAt": "2023-10-26T13:19:31.401765Z",
-   "messageCount": 3,
+    "messageCount": 3,
     "recentMessages": [
       {
         "id": 32,
@@ -66,7 +66,7 @@
     "topReactions": [
       ...
     ]
-  }
+ }
   ```
 
 <br/>
