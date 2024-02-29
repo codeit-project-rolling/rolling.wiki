@@ -1,11 +1,10 @@
-# 실습용 API 호스트
+# API 호스트
+## 실습용
  ```
  https://rolling-api.vercel.app/
  ```
 
-<br/>
-
-# 기수/팀 별 루트 URL
+## 기수/팀 별 루트 URL
 ```
 `https://rolling-api.vercel.app/{기수}-{팀}/`
 ```
