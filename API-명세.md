@@ -1,96 +1,96 @@
 # 실습용 API 호스트
-> ```
-> https://rolling-api.vercel.app/
-> ```
+ ```
+ https://rolling-api.vercel.app/
+ ```
 
 # 기수/팀 별 루트 URL
-> ```
-> `https://rolling-api.vercel.app/{기수}-{팀}/`
-> ```
+```
+`https://rolling-api.vercel.app/{기수}-{팀}/`
+```
 
 > 롤링 API는 URL에 포함되는 기수와 팀 번호를 통해 구분합니다. 기수와 팀 번호는 도메인 바로 뒤 경로에 `/{기수}-{팀}/` 형태로 추가됩니다. 예를 들어 0기 3팀이면 `https://rolling-api.vercel.app/0-3/` 이렇게 시작하는 URL을 사용해야 다른 팀들과 구분됩니다. 팀/기수별 기본 URL 뒤에 아래 엔드포인트들을 추가해서 리퀘스트를 보내주세요.
 
 # 1. 대상 (Recipient)
 
-> 게시판에 등록하는 롤링 페이퍼 대상 데이터를 저장합니다.
+게시판에 등록하는 롤링 페이퍼 대상 데이터를 저장합니다.
 
-> ## 객체
-> - `id`: integer  
-> 롤링 페이퍼 대상 객체에 대한 고유 식별자.
-> - `name`: string  
-> 롤링 페이퍼 대상의 이름.
-> - `backgroundColor`: string (“beige” | “purple” | “blue” | “green”)  
-> 롤링 페이퍼 대상 게시글이 사용할 배경색. “beige” | “purple” | “blue” | “green” 중 하나의 값을 사용해야 합니다.
-> - `backgroundImageURL`: string  
-> 롤링 페이퍼 대상 게시글이 사용할 배경 사진에 대한 URL.
-> - `messageCount`: integer  
-> 롤링 페이퍼 대상에 달린 총 메세지 수.
-> - `recentMessages`: message[]  
-> 롤링 페이퍼 대상에 대한 가장 최신 메세지 3개.
-> - `reactionCount`: integer 😁  
-> 롤링 페이퍼 대상에 달린 리액션 총 수.
-> - `topReactions`: reaction   
-> 롤링 페이퍼 대상에 가장 많이 달린 리액션 3개.
-> - `createdAt`: string  
-> 객체가 생성된 시점.
+## 객체
+ - `id`: integer  
+ 롤링 페이퍼 대상 객체에 대한 고유 식별자.
+ - `name`: string  
+ 롤링 페이퍼 대상의 이름.
+ - `backgroundColor`: string (“beige” | “purple” | “blue” | “green”)  
+ 롤링 페이퍼 대상 게시글이 사용할 배경색. “beige” | “purple” | “blue” | “green” 중 하나의 값을 사용해야 합니다.
+ - `backgroundImageURL`: string  
+ 롤링 페이퍼 대상 게시글이 사용할 배경 사진에 대한 URL.
+ - `messageCount`: integer  
+ 롤링 페이퍼 대상에 달린 총 메세지 수.
+ - `recentMessages`: message[]  
+ 롤링 페이퍼 대상에 대한 가장 최신 메세지 3개.
+ - `reactionCount`: integer 😁  
+ 롤링 페이퍼 대상에 달린 리액션 총 수.
+ - `topReactions`: reaction   
+ 롤링 페이퍼 대상에 가장 많이 달린 리액션 3개.
+ - `createdAt`: string  
+ 객체가 생성된 시점.
 
-> ### 예시
-> ```json
-> {
->   "id": 2,
->   "name": "강영훈",
->   "backgroundColor": "green",
->   "backgroundImageURL": null,
->   "createdAt": "2023-10-26T13:19:31.401765Z",
->   "messageCount": 3,
->   "recentMessages": [
->     {
->       "id": 32,
->       "recipientId": 2,
->       "sender": "김하은",
->       "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
->       "relationship": "가족",
->       "content": "열심히 일하는 모습 멋있습니다.",
->       "font": "Pretendard",
->       "createdAt": "2023-11-01T08:05:25.399056Z"
->     },
->     ...
->   ],
->   "reactionCount": 48,
->   "topReactions": [
->     ...
->   ]
-> }
-> ```
+ ### 예시
+ ```json
+ {
+    "id": 2,
+    "name": "강영훈",
+    "backgroundColor": "green",
+    "backgroundImageURL": null,
+    "createdAt": "2023-10-26T13:19:31.401765Z",
+   "messageCount": 3,
+    "recentMessages": [
+      {
+        "id": 32,
+        "recipientId": 2,
+        "sender": "김하은",
+        "profileImageURL": "https://fastly.picsum.photos/id/311/200/200.jpg?hmac=CHiYGYQ3Xpesshw5eYWH7U0Kyl9zMTZLQuRDU4OtyH8",
+        "relationship": "가족",
+        "content": "열심히 일하는 모습 멋있습니다.",
+        "font": "Pretendard",
+        "createdAt": "2023-11-01T08:05:25.399056Z"
+      },
+      ...
+   ],
+    "reactionCount": 48,
+    "topReactions": [
+      ...
+    ]
+  }
+  ```
 
-> ## 엔드포인트
-> ```
-> POST   /recipients/
-> GET    /recipients/
-> GET    /recipients/{recipientId}/
-> DELETE /recipients/{recipientId}/
-> ```
+## 엔드포인트
+ ```
+ POST   /recipients/
+ GET    /recipients/
+ GET    /recipients/{recipientId}/
+ DELETE /recipients/{recipientId}/
+ ```
 
-> ## 롤링 페이퍼 대상 생성
-> ### 엔드포인트
-> - `POST /recipients/`
+ ## 롤링 페이퍼 대상 생성
+ ### 엔드포인트
+ - `POST /recipients/`
 
-> ### 바디 파라미터
-> - `name`: string required  
-> 롤링 페이퍼 대상의 이름.
-> - `backgroundColor`: string required  
-> 롤링 페이퍼 대상 게시글이 사용할 배경색. “beige” | “purple” | “blue” | “green” 중 하나의 값을 사용해야 합니다.
+ ### 바디 파라미터
+ - `name`: string required  
+ 롤링 페이퍼 대상의 이름.
+ - `backgroundColor`: string required  
+ 롤링 페이퍼 대상 게시글이 사용할 배경색. “beige” | “purple” | “blue” | “green” 중 하나의 값을 사용해야 합니다.
 
-> ### 리퀘스트 예시
-> ```
-> POST https://rolling-api.vercel.app/0-3/recipients/
-> Content-Type: application/json
+ ### 리퀘스트 예시
+ ```
+ POST https://rolling-api.vercel.app/0-3/recipients/
+ Content-Type: application/json
 
-> {
-> 	"name": "강영훈",
->   "backgroundColor": "purple"
-> }
-> ```
+ {
+ 	"name": "강영훈",
+   "backgroundColor": "purple"
+ }
+ ```
 
 > ### 리스폰스
 > 객체 생성 성공할 시, 201 상태 코드와 함께 롤링 페이퍼 대상 객체가 리스폰스 바디로 리턴됩니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
