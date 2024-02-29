@@ -97,7 +97,7 @@
  Content-Type: application/json
 
  {
- 	"name": "강영훈",
+   "name": "강영훈",
    "backgroundColor": "purple"
  }
  ```
