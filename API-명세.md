@@ -42,7 +42,7 @@
 
  ### 예시
  ```json
- {
+  {
     "id": 2,
     "name": "강영훈",
     "backgroundColor": "green",
@@ -66,7 +66,7 @@
     "topReactions": [
       ...
     ]
- }
+  }
   ```
 
 <br/>
