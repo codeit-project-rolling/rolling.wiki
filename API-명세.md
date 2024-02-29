@@ -175,7 +175,7 @@ GET https://rolling-api.vercel.app/0-3/recipients/?limit=2&offset=1&sort=like
 ### 리턴 내용
 유효한 URL 파라미터를 제공했을 시, 204 상태 코드가 리턴됩니다. 바디에는 아무 데이터가 리턴되지 않습니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
-# 메세지 (Message
+# 2. 메세지 (Message
 
 )
 롤링 페이퍼 대상에게 남기는 메세지 데이터를 저장합니다.
@@ -305,7 +305,7 @@ GET https://rolling-api.vercel.app/0-3/recipients/2/messages/?limit=3&offset=1
 #### 리턴 내용
 유효한 URL 파라미터를 제공했을 시, 204 상태 코드가 리턴됩니다. 바디에는 아무 데이터가 리턴되지 않습니다. 실패 시, 적절한 에러 상태 코드와 메세지가 리턴됩니다.
 
-# 리액션 (Reaction)
+# 3. 리액션 (Reaction)
 롤링 페이퍼 객체에 대한 리액션 데이터를 저장합니다.
 
 ## 객체
